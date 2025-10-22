@@ -1,0 +1,243 @@
+/* General page style */
+body {
+  background: url('C:\Users\jhp\project ibm\my-app2\src\expense.jpg');
+  background-size: cover;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center; /* makes all text center by default */
+}
+
+/* Navbar styling */
+nav {
+  background-color: #343a40;
+  padding: 12px 20px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #ffc107;
+}
+
+/* Main container - slightly smaller */
+.app-container {
+  max-width: 450px;         /* reduced width */
+  margin: 25px auto;        /* less spacing */
+  padding: 18px;            /* smaller padding */
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Logo/Profile */
+.profile-photo {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #191d21;
+  margin-bottom: 15px;
+}
+
+/* Heading */
+h1, h2, h3, h5 {
+  color: #007bff;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Input section / Add Box - compact */
+.input-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;                /* smaller gap */
+  justify-content: center;
+  margin-bottom: 12px;     /* less space below */
+}
+
+.input-section input {
+  padding: 8px;             /* smaller padding */
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 13px;          /* smaller font */
+  min-width: 120px;         /* reduced width */
+}
+
+.input-section input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 4px rgba(0, 123, 255, 0.3);
+}
+
+.input-section button {
+  padding: 8px 14px;        /* smaller button */
+  background: #007bff;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.input-section button:hover {
+  background: #0056b3;
+}
+
+/* Transaction history */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 15px auto;
+  max-width: 500px;
+  text-align: left;
+}
+
+ul li {
+  background: #f8f9fa;
+  padding: 10px;
+  margin: 6px 0;
+  border-left: 6px solid #007bff;
+  border-radius: 6px;
+  transition: transform 0.2s ease;
+}
+
+ul li:hover {
+  transform: translateX(5px);
+  background: #eef3ff;
+}
+
+/* About Section */
+#About {
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  line-height: 1.6;
+}
+
+/* Contact Section */
+#Contact {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  text-align: center; /* Center text */
+  line-height: 1.8;
+}
+
+/* Heading */
+#Contact h1 {
+  font-size: 26px;
+  color: #007bff;
+  margin-bottom: 15px;
+}
+
+/* Paragraph */
+#Contact p {
+  font-size: 16px;
+  color: #333;
+  margin: 0;
+}
+
+/* Links (email, phone) */
+#Contact a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+#Contact a:hover {
+  text-decoration: underline;
+}
+
+/* Login Container */
+.login-container {
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 30px;
+  background: #ffffff;
+  border: 2px solid #007bff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Heading */
+.login-container h2 {
+  margin-bottom: 20px;
+  color: #007bff;
+}
+
+/* Input fields */
+.login-container input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  text-align: center;
+}
+
+/* Buttons */
+.login-container button {
+  padding: 10px 18px;
+  margin: 10px 5px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  color: white;
+}
+
+.login-container button[type="submit"] {
+  background: #007bff;
+}
+
+.login-container button[type="submit"]:hover {
+  background: #0056b3;
+}
+
+.login-container button[type="button"] {
+  background: #28a745;
+}
+
+.login-container button[type="button"]:hover {
+  background: #1e7e34;
+}
+
+/* Messages */
+.login-container p {
+  margin: 10px 0;
+  font-size: 14px;
+  font-weight: bold;
+  color: red;
+}
+
+/* Responsive adjustments for Add Box / Inputs */
+@media (max-width: 480px) {
+  .input-section input {
+    min-width: 100px;
+    font-size: 12px;
+    padding: 6px;
+  }
+
+  .input-section button {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+
+  .app-container {
+    max-width: 90%;
+    padding: 12px;
+  }
+}
